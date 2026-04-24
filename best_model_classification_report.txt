@@ -1,0 +1,12 @@
+Best model: Naive Bayes
+
+              precision    recall  f1-score   support
+
+     English       0.91      1.00      0.95        10
+         Luo       1.00      1.00      1.00        10
+       Sheng       1.00      0.50      0.67        10
+     Swahili       0.71      1.00      0.83        10
+
+    accuracy                           0.88        40
+   macro avg       0.91      0.88      0.86        40
+weighted avg       0.91      0.88      0.86        40
